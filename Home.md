@@ -1,8 +1,8 @@
 ## What is the EBSN Professional Development Series? 
-The primary objective of the project is to create online Continuous Professional Development (CPD) courses for adult literacy practitioners across Europe. 
-These Massive Open Online Courses (MOOCs) were designed, implemented and tested between 2021-2023 and are based on the recognised needs of adult literacy practitioners. 
+The primary objective of the project is to create pilot online Continuous Professional Development (CPD) courses for adult literacy practitioners across Europe. 
+These pilot Massive Open Online Courses (MOOCs) were designed, implemented and tested between 2021-2023 and are based on the recognised needs of adult literacy practitioners. 
 
-The six courses developed are: 
+The six courses piloted were: 
 1.	Approaching Digital Teaching and Learning 
 2.	Basic Literacy 
 3.	Diversity and Interculturalism
@@ -13,7 +13,7 @@ The six courses developed are:
 ![image](https://github.com/BronaConroy/EBSN-MOOCs/assets/156086083/88b15dbf-c4a4-4f35-9759-bcbb93ce3f67)
 
 
-The second aim of the project is to develop Open Educational Resources (OERs) which are resource documents designed to accompany the CPD courses. These resources are designed to complement the learning experience.
+The second aim of the project is to develop pilot Open Educational Resources (OERs) which are resource documents designed to accompany the CPD courses. These pilot resources were designed to complement the learning experience.
 
 ## Using the courses: 
 
@@ -29,10 +29,10 @@ This means you are free to:
 
 ***
 
-### The resources that are available here should help you with this process. We have included: 
-* 6 Courses saved in common cartridge (.imscc) format. These should plug in to any Learning Management System
-* 4 Open Educational Resources (OERs)
-* Documentation to get started: Facilitator Guide, Participant Guide and more!
+**The resources that are available here should help you with this process. We have included:**
+* [6 Courses saved in common cartridge (.imscc) format.](https://github.com/BronaConroy/EBSN-MOOCs/tree/main/Courses%20(.imscc%20files)) These should plug in to any Learning Management System
+* [4 Open Educational Resources (OERs)](https://github.com/BronaConroy/EBSN-MOOCs/tree/main/OERs)
+* [Documentation to get started](https://github.com/BronaConroy/EBSN-MOOCs/tree/main/Documentation): Facilitator Guide, Participant Guide and more!
 
 ### Visit our website:
 https://teaching.basicskills.eu/ 
